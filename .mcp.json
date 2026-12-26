@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "monkeyface": {
+      "type": "http",
+      "url": "https://monkeyface.co/mcp"
+    }
+  }
+}
