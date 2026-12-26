@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "monkeyface-mcp",
+  "version": "1.2.2",
+  "description": "Gives blind AI coding agents live App Store & Google Play ground truth (650K+ mobile apps): est. revenue, crowding checks, missing Android or language gaps, and open opportunities backed by 1-2★ rival complaints (free, no key).",
+  "author": {
+    "name": "MonkeyFace",
+    "email": "login@monkeyface.co",
+    "url": "https://monkeyface.co"
+  },
+  "homepage": "https://monkeyface.co/mcp",
+  "repository": "https://github.com/thekidon/monkeyface-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "app-store",
+    "google-play",
+    "mobile-apps",
+    "market-intelligence",
+    "aso",
+    "ios",
+    "android",
+    "indie-apps"
+  ],
+  "mcpServers": "./mcp.json"
+}
