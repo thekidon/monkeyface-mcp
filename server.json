@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thekidon/monkeyface-mcp",
+  "title": "MonkeyFace App Store & Google Play Intelligence",
+  "description": "Gives blind AI agents live App Store & Play data (650K+): est. revenue, gaps & open opportunities.",
+  "repository": {
+    "url": "https://github.com/thekidon/monkeyface-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://monkeyface.co/mcp",
+  "version": "1.2.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://monkeyface.co/mcp"
+    }
+  ]
+}
